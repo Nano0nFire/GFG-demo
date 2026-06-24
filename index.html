@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Bouquet Globe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark">
+  <button id="theme-toggle">☀ ライト</button>
+
+  <div id="scene">
+    <!-- 球の中心に出すスモーク -->
+    <div id="smoke"></div>
+    <!-- 球面上の要素が入るコンテナ -->
+    <div id="sphere"></div>
+  </div>
+
+  <div id="hint">ドラッグで回転 / ホイール・ピンチでズーム / 要素をタップで詳細</div>
+
+  <div id="zoom-controls">
+    <button id="zoom-in" aria-label="zoom in">＋</button>
+    <button id="zoom-out" aria-label="zoom out">－</button>
+  </div>
+
+  <!-- タップ時のカード形式ポップアップ -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button class="modal-close" aria-label="close">&times;</button>
+      <div class="modal-img-wrap">
+        <img class="modal-img" alt="" />
+      </div>
+      <h2 class="modal-title"></h2>
+      <p class="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

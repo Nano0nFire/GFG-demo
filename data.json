@@ -1,0 +1,62 @@
+{
+  "config": {
+    "sphereRadius": 600,
+    "perspective": 1000,
+    "autoRotateSpeed": 0.0016,
+    "clusterSpread": 0.5,
+    "itemSize": 120,
+    "zoom": 1,
+    "zoomMin": 0.5,
+    "zoomMax": 2.5
+  },
+  "categories": [
+    {
+      "name": "Romantic",
+      "label": "Romantic系",
+      "image": "refs/images/romantic.png",
+      "colors": ["#ff9ec4", "#ff6fa5"],
+      "description": "これはRomantic系です。やわらかなピンクで甘く優しい雰囲気の花束です。",
+      "items": ["A", "B", "C", "D"]
+    },
+    {
+      "name": "Dramatic",
+      "label": "Dramatic系",
+      "image": "refs/images/dramatic.png",
+      "colors": ["#ff4d4d", "#4a7bff", "#ffd24a"],
+      "description": "これはDramatic系です。赤・青・黄が映える、情熱的で印象的な花束です。",
+      "items": ["A", "B", "C", "D"]
+    },
+    {
+      "name": "Elegant",
+      "label": "Elegant系",
+      "image": "refs/images/elegant.png",
+      "colors": ["#f7c6d4", "#eecad6"],
+      "description": "これはElegant系です。薄ピンクで上品で洗練された印象の花束です。",
+      "items": ["A", "B", "C", "D"]
+    },
+    {
+      "name": "Noble",
+      "label": "Noble系",
+      "image": "refs/images/noble.png",
+      "colors": ["#7d93b0", "#5d76a0"],
+      "description": "これはNoble系です。グレーがかったブルーで気高く落ち着いた花束です。",
+      "items": ["A", "B", "C", "D"]
+    },
+    {
+      "name": "Sincere",
+      "label": "Sincere系",
+      "image": "refs/images/sincere.png",
+      "colors": ["#eef2f6", "#d7dde4"],
+      "description": "これはSincere系です。銀がかった純白で誠実で清らかな花束です。",
+      "items": ["A", "B", "C", "D"]
+    },
+    {
+      "name": "Vibrant",
+      "label": "Vibrant系",
+      "image": "refs/images/vibrant.png",
+      "colors": ["#ffb877", "#ff9a4d"],
+      "description": "これはVibrant系です。薄いオレンジで明るく元気いっぱいの花束です。",
+      "items": ["A", "B", "C", "D"]
+    }
+  ]
+}
